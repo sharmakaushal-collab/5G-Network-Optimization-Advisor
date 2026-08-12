@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+config.py
+.env
+test_watsonx.py
+test_chat.py
+check_credentials.py
+node_modules/
+.DS_Store
+Thumbs.db
